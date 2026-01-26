@@ -5,7 +5,7 @@ import NotFound from "./pages/NotFound"
 
 const skeelooRouter = createBrowserRouter([
   { path: '/', element: <Home /> },
-  { path: 'booking', element: <Booking /> },
+  { path: '/booking', element: <Booking /> },
   { path: '*', element: <NotFound /> },
 ])
 
